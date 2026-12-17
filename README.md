@@ -25,10 +25,6 @@ sudo dpkg --add-architecture i386;sudo apt update
 sudo apt install -y libstdc++6:i386 libgcc1:i386 libcurl4-gnutls-dev:i386 lib32gcc-s1
 sudo apt install -y steamcmd
 ```
-- python3 [steam\[client\]](https://github.com/ValvePython/steam) package
-```bash
-sudo python3 -m pip install --break-system-packages -U steam[client]
-```
 
 ## Setup
 1. Launch your DST Dedicated Server(s) at least once, thanks to the [Klei's script file](https://accounts.klei.com/assets/gamesetup/linux/run_dedicated_servers.sh).
